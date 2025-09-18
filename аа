@@ -1,0 +1,20 @@
+// Example program
+#include <iostream>
+using namespace std;
+int main()
+{// Объявление переменных
+    double a, b, S;
+
+    // Ввод катетов
+    cout << "Введите катет a: ";
+    cin >> a;
+
+    cout << "Введите катет b: ";
+    cin >> b;
+
+    // Вычисление площади
+    S = (a * b) / 2;
+
+    // Вывод результата
+    cout << "Площадь треугольника: " << S << endl;
+}    
